@@ -1,0 +1,41 @@
+/* essential dropdown functionality */
+.disabled {
+    color: lightgrey;
+}
+
+.hidden {
+    display: none;
+}
+
+.shown {
+    display: block;
+}
+
+/*
+    Found by trial and error, very specifically for
+    these country names and flags
+*/
+.dropdown {
+    width: 160px;
+}
+/* */
+
+/* sepcific select stylings */
+
+.flag {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.Aussie {
+    background-image: url('../images/AussieFlag.webp');
+}
+
+.Arab {
+    background-image: url('../images/UAEFlag.webp');
+}
+
+.Indian {
+    background-image: url('../images/IndianFlag.webp');
+}

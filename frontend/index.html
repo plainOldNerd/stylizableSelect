@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <script src="scripts/selectHandler.js" ></script>
+        <link rel="stylesheet" href="styles/selectStyles.css" />
+    </head>
+    <body>
+        <select>
+            <option selected disabled>
+                Select a country:
+            </option>
+            <option style="background-color: red;">
+                Australia
+            </option>
+            <option>
+                United Arab Emirates
+            </option>
+            <option>
+                India
+            </option>
+        </select>
+
+        <br /> <br />
+
+        <div class="dropdown" onclick="handleClick()">
+            <div class="disabled" id="selected">
+                Select a country:
+            </div>
+            <div class="hidden">
+                <div class="disabled" id="Select a country:">
+                    Select a country:
+                </div>
+                <div id="Australia" class="Aussie flag">Australia</div>
+                <div id="United Arab Emirates" class="Arab flag">United Arab 
+                    Emirates
+                </div>
+                <div id="India" class="Indian flag">India</div>
+            </div>
+        </div>
+    </body>
+</html>
